@@ -19,4 +19,3 @@ BITAmin (AI Club) — 16th | (Jul 2025 – present)
 ---
 ## 📫 Contact
 - Email: [esbdk@naver.com]
-<img width="468" height="558" alt="image" src="https://github.com/user-attachments/assets/a219cf8c-d282-48c9-8fa5-f32834bc5cfc" />
